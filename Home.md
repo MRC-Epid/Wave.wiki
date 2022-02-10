@@ -15,7 +15,7 @@
 
 ## Introduction 
 
-Wave is a Python library for the processing of waveform accelerometery data. Wave provides an efficient and user-friendly way of processing data without the requirements of dedicated computer clusters. The library currently accepts accelerometry data from binary AX3 or GENEActiv files to give intensity and/or orientation of monitor statistics at specified time resolution(s). This is designed to be a more user-friendly version of [pampro](https://github.com/MRC-Epid/pampro).
+Wave is a Python library for the processing of waveform accelerometery data collected in epidemiological studies. The ultimate goal is to provide a turn-key solution for physical activity data analysis, replicating published methodologies in a monitor-agnostic framework. Wave provides an efficient and user-friendly way of processing data without the requirements of dedicated computer clusters. The library currently accepts accelerometry data from binary AX3 or GENEActiv files to give intensity and/or orientation of monitor statistics at specified time resolution(s). The computation of Wave is similar in design to that of [pampro](https://github.com/MRC-Epid/pampro) but scaled to be run on standalone computers and laptops.
 
 ## Getting Started
 

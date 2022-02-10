@@ -1,3 +1,10 @@
+# FAQ
+
+- [What data formats does Wave accept?](#What-data-formats-does-Wave-accept?)
+- [Do I need a high-specification PC to process files?](#Do-I-need-a-high-specification-PC-to-process-files?)  
+- [What size files can I process?](#What-size-files-can-I-process?)    
+
+
 ## What data formats does Wave accept?
 
 Wave currently accepts either **_.bin_** or **_.cwa_** data formats.

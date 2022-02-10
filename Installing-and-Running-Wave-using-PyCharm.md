@@ -17,7 +17,7 @@ In order to install wave (wave PyCharm) the computer will need both Python and P
 ***
 
 ## Downloading Wave
-- Navigate to the Wave main page on Github [Click Here](https://github.com/Cobine/Wave)
+- Navigate to the Wave main page on Github [Click Here](https://github.com/MRC-Epid/Wave/)
 - Click "Code" (in green) and the "Download Zip"
     * This should download Wave to your downloads folder
 - move the zip file to the study folder that needs processing

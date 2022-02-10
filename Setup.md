@@ -6,7 +6,7 @@ If you have problems with the packages or repositories please report them at x.
 
 ## Executable
 
-Download the latest [executable](https://github.com/Cobine/Wave/releases) file for the Wave Python Library suitable for your operating system. Run it from anywhere you want, there is no installation required with this method.
+Download the latest [executable](https://github.com/MRC-Epid/Wave/releases) file for the Wave Python Library suitable for your operating system. Run it from anywhere you want, there is no installation required with this method.
 
 ## Command Line
 

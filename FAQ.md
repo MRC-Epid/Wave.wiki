@@ -8,7 +8,7 @@ Wave is designed to be compatible with laptops and computers.  Please see the [r
 
 ## What size files can I process?
 
-The most fundamental system requirement is RAM, as Wave saves on CPU performance by using large matrices and stores these in the RAM. However, the smaller the data files the less this requirement becomes. The size of your file is dictated by the frequency of the device and the number of days of measurement. A 14 day measurement at 100 Hz will generate a large, 300 Mb, file although there are differences in file size between GENEactiv and Axivity due to how the data is written. Wave has been designed to process files up to this size using the minimum specifications. 
+The most fundamental system requirement is RAM, as Wave saves on CPU performance by using large matrices and stores these in the RAM. However, the smaller the data files the less this requirement becomes. The size of your file is dictated by the frequency of the device and the number of days of measurement. A 14 day measurement at 100 Hz will generate a large, 300 Mb, file although there are differences in size between GENEactiv and Axivity files due to how the data is written. Wave has been designed to process files up to this size using the minimum specifications. 
 
 ## Can I process multiple files from a project using Wave?
 

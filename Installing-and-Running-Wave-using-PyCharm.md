@@ -38,7 +38,7 @@ In order to install wave (wave PyCharm) the computer will need both Python and P
 - Leave python version as default 
 - Untick create a main.py
 
-![Pycharm settings](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/PyCharm_NewProject2.JPG)
+![Pycharm settings](https://github.com/MRC-Epid/Wave/blob/main/Images/SetUp_Images/PyCharm_NewProject2.JPG)
 
 - Once done click "Create", then "create from existing sources" (may not be seen if brand new project) and choose "This window"
 - This will take a few minutes for all to be set up to complete

@@ -8,7 +8,7 @@ Please check the
 
 ## Do I need a high-specification PC to process files?
    
-Wave can be used on a laptop or a PC. Please see the requirements (ADD LINK) page for further information on the specification requirements of the machine.
+Wave can be used on a laptop or a PC. Please see the [requirements](https://github.com/MRC-Epid/Wave/wiki/Requirements#system-specifications) page for further information on the specification requirements of the machine.
 
 ## Can I process multiple files from a project using Wave?
 

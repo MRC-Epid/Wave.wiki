@@ -24,7 +24,7 @@ Please ensure you meet the system requirements before continuing, these can be f
 ## Resources
    
 - [Requirements](Requirements)
-- [Releases](https://github.com/Cobine/Wave/releases)   
+- [Releases](https://github.com/MRC-Epid/Wave/releases)   
 - [Setup](Setup)
 - [User Guide](User-Guide)
 - [Example Files](Examples)

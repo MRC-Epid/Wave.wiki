@@ -3,7 +3,7 @@
 - [What data formats does Wave accept?](#What-data-formats-does-Wave-accept?)
 - [Do I need a high-specification PC to process files?](#Do-I-need-a-high-specification-PC-to-process-files?)  
 - [What size files can I process?](#What-size-files-can-I-process?)    
-- [Can I process multiple files from a project using Wave?](#Can-I-process-multiple-files-from-a-project-using-Wave?
+- [Can I process multiple files from a project using Wave?](#Can-I-process-multiple-files-from-a-project-using-Wave?)
 
 
 ## What data formats does Wave accept?

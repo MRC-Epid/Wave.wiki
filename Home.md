@@ -33,7 +33,7 @@ Please ensure you meet the system requirements before continuing, these can be f
 
 ## Help & Community 
 
-- [Gitter](https://gitter.im/MRC-Wave/Support)
+- [Discussions](https://github.com/MRC-Epid/Wave/discussions)
 - [FAQ](FAQ)
  
 

@@ -11,7 +11,7 @@
 
 ---
 
-## 1. Opening the Software  
+## 1. Opening the Software    
 To open the software, double click the Wave.exe file if downloaded from [here](https://github.com/Cobine/Wave/releases). It may take a couple of minutes before it opens.   
 Alternatively, to install and run Wave using Pycharm, click [here](https://github.com/Cobine/Wave/wiki/Installing-and-Running-Wave-using-PyCharm) for instructions. 
   

@@ -3,8 +3,7 @@
 - [System Specifications](#system-specifications)
 - [Tips](#tips)    
   * [Windows](#windows)
-  * [MacOS](#macos)  
-  * [Linux](#linux)    
+  * [Linux](#linux)  
 
 
 ## System Specifications
@@ -14,7 +13,7 @@ The minimum suggested requirements for using Wave are:
 - Operating System
   * Windows 7 64-Bit
   * Windows 10 64-Bit
-  * MacOS
+
 - RAM
   * 4 GB
 - Storage
@@ -30,21 +29,15 @@ The minimum suggested requirements for using Wave are:
 
 ### Windows
 
-- Wave utilises RAM to handle large arrays whilst processing accelerometry data, particularly during the calibration stage. When running larger files, such as 14 day files, it is recommended to free up as much memory as possible. You can do this by monitoring the memory usage in windows Task Manager and closing unnecessary applications to free up the resource. 
+- Wave utilises RAM to handle large arrays whilst processing accelerometry data, particularly during the calibration stage. When running larger files, such as 14 day files, it is recommended to free up as much memory as possible. You can do this by monitoring the memory usage in windows Task Manager and closing unnecessary applications to free up the resource. The links below navigate to external help pages:
   * [How to open Task Manager](https://www.howtogeek.com/66622/stupid-geek-tricks-6-ways-to-open-windows-task-manager/)
   * [Closing applications with Task Manager](https://www.windowscentral.com/how-identify-and-terminate-high-resource-processes-using-task-manager-windows-10)
 
-- If you have followed the above but are still having problems then an alternative is to increase the virtual memory of your machine. Note that you need administrator privileges on your machine to do this. Virtual memory, also known as the swap file, uses part of your hard drive to effectively expand your RAM, allowing you to run more programs than it could otherwise handle. Microsoft recommends that you set virtual memory to be no less than 1.5 times and no more than 3 times the amount of RAM on your computer. 
+- If you have followed the above but are still having problems then an alternative is to increase the virtual memory of your machine. Note that you need administrator privileges on your machine to do this. Virtual memory, also known as the swap file, uses part of your hard drive to effectively expand your RAM, allowing you to run more programs than it could otherwise handle. Microsoft recommends that you set virtual memory to be no less than 1.5 times and no more than 3 times the amount of RAM on your computer. The link below navigates to external help pages:
   * [Virtual Memory Guide](https://www.windowscentral.com/how-change-virtual-memory-size-windows-10?amp)
 
 ***
 
-### MacOS
-- Wave utilises RAM to handle large arrays whilst processing accelerometry data, particularly during the calibration stage. When running larger files, such as 14 day files, it is recommended to free up as much memory as possible. You can do this by monitoring the memory usage in the Activity Monitor for Mac and closing unnecessary applications to free up the resource. 
-- Mac should work to free up memory for all available tasks, but if further advice is needed to free up memory, please see the link below 
-    * [Tips on increasing free RAM for Mac](https://www.macworld.co.uk/how-to/free-memory-ram-mac-3681038/)
-
-***
 
 ### Linux
 - Wave utilises RAM to handle large arrays whilst processing accelerometry data, particularly during the calibration stage. When running larger files, such as 14 day files, it is recommended to free up as much memory as possible. You can do this by monitoring the memory usage by following the steps in the link below:

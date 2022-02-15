@@ -92,4 +92,4 @@ python run.py
 - From this point, after 1-2 minutes, wave should open.
 - See [User Guide](https://github.com/Cobine/Wave/wiki/User-Guide) on how to run wave
 
-![WaveHomeScreen](https://github.com/MRC-Epid/Wave/blob/main/Images/SetUp_Images/RunWave_4.png)
+![WaveHomeScreen](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/1.0_WaveHomeScreen.png)

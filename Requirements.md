@@ -8,6 +8,7 @@
 
 ## System Specifications
 
+**Please note: Wave currently will work on both Windows and Linux (see specifications below). There is currently no plan to produce a Mac version of Wave. **
 The minimum suggested requirements for using Wave are:
 
 - Operating System

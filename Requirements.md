@@ -13,6 +13,7 @@ The minimum suggested requirements for using Wave are:
 - Operating System
   * Windows 7 64-Bit
   * Windows 10 64-Bit
+  * Windows 11 64-Bit
 
 - RAM
   * 4 GB

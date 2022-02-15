@@ -8,7 +8,6 @@
   * [Setup](Setup)
   * [User Guide](https://github.com/MRC-Epid/Wave/wiki/User-Guide/)
   * [Example Files](Examples)
-  * [Videos](Videos)
 - [Help & Community](#help---community)
   * [Gitter](#gitter)
   * [FAQ](#faq)
@@ -28,8 +27,6 @@ Please ensure you meet the system requirements before continuing, these can be f
 - [Setup](Setup)
 - [User Guide](User-Guide)
 - [Example Files](Examples)
-- [Videos](Videos)
-
 
 ## Help & Community 
 

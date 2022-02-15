@@ -30,7 +30,7 @@ In order to install Wave (wave PyCharm) the computer will need both Python and P
 - Open PyCharm
 - Create a new project passing it the top level folder path of the project
 
-![Creating new environment image](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/PyCharm_NewProject1_1.JPG)
+![Creating new environment image](https://github.com/MRC-Epid/Wave/blob/main/Images/SetUp_Images/PyCharm_NewProject1_1.JPG)
 
 - Whilst creating the project make sure to follow the settings as shown in the image below (please note, your version of python my be different to that of the image).
 - This will inherit the location of the main folder

@@ -1,6 +1,6 @@
 ## Overview
 
-You can install Wave on many operating systems or build it yourself. Please see below for all the different ways to install Wave.
+You can install Wave across either a Windows or Linux platform. Please see below for all the different ways to install Wave.
 
 If you have problems with the packages or repositories please report them at x.
 
@@ -20,5 +20,4 @@ Please [Click Here](Installing-and-Running-Wave-using-PyCharm) to follow the ins
 
 Should you feel confident in command line input, Wave can be installed using the commands for any of the below Operating Systems:
 - [Windows](Windows)
-- [macOS](macOS)
 - [Linux](Linux)

@@ -43,7 +43,7 @@ In order to install Wave (wave PyCharm) the computer will need both Python and P
 - Once done click "Create", then "create from existing sources" (may not be seen if brand new project) and choose "This window"
 - This will take a few minutes for all to be set up to complete
 
-![Pycharm existing settings](https://github.com/MRC-Epid/Wave/Wave/blob/main/Images/SetUp_Images/PyCharm_NewProject3.JPG)
+![Pycharm existing settings](https://github.com/MRC-Epid/Wave/blob/main/Images/SetUp_Images/PyCharm_NewProject3.JPG)
 
 - The new project is ready to run when the folder path can be seen on the left of PyCharm.
 
@@ -53,7 +53,7 @@ In order to install Wave (wave PyCharm) the computer will need both Python and P
 
 - Click Terminal (button left hand corner). This will open the project folder which has just been specified.
 
-![Pycharm New Terminal](https://github.com/MRC-Epid/Wave/Wave/blob/main/Images/SetUp_Images/PyCharm_NewProject4.jpg)
+![Pycharm New Terminal](https://github.com/MRC-Epid/Wave/blob/main/Images/SetUp_Images/PyCharm_NewProject4.jpg)
 
 - Change directory to the Wave_Software folder (which is found within wave-main folder)
 
@@ -61,7 +61,7 @@ In order to install Wave (wave PyCharm) the computer will need both Python and P
 cd ./wave-main/Wave_Software
 ```
 
-![Wave Folder](https://github.com/MRC-Epid/Wave/Wave/blob/main/Images/SetUp_Images/PyCharm_WaveInstall1.JPG)
+![Wave Folder](https://github.com/MRC-Epid/Wave/blob/main/Images/SetUp_Images/PyCharm_WaveInstall1.JPG)
 
 - Type **"pip install -r requirements.txt"**.
     * This could take up to 20-30 minutes depending on your own PC.
@@ -71,7 +71,7 @@ cd ./wave-main/Wave_Software
 pip install -r requirements.txt
 ```
 
-![Requirements.txt](https://github.com/MRC-Epid/Wave/Wave/blob/main/Images/SetUp_Images/PyCharm_WaveInstall2.JPG)
+![Requirements.txt](https://github.com/MRC-Epid/Wave/blob/main/Images/SetUp_Images/PyCharm_WaveInstall2.JPG)
 
 - Everything is complete when the original line ending with ">" can be seen.
 
@@ -87,9 +87,9 @@ pip install -r requirements.txt
 python run.py
 ```
 
-![RunWave](https://github.com/MRC-Epid/Wave/Wave/blob/main/Images/SetUp_Images/PyCharm_WaveInstall3.JPG)
+![RunWave](https://github.com/MRC-Epid/Wave/blob/main/Images/SetUp_Images/PyCharm_WaveInstall3.JPG)
 
 - From this point, after 1-2 minutes, wave should open.
 - See [User Guide](https://github.com/Cobine/Wave/wiki/User-Guide) on how to run wave
 
-![WaveHomeScreen](https://github.com/MRC-Epid/Wave/Wave/blob/main/Images/SetUp_Images/RunWave_4.png)
+![WaveHomeScreen](https://github.com/MRC-Epid/Wave/blob/main/Images/SetUp_Images/RunWave_4.png)

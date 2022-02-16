@@ -3,7 +3,7 @@
   * [2. Home Screen](#2-home-screen)
   * [3. Loading Files](#3-loading-files)
   * [4. Load Output folder](#4-load-output-folder)
-  * [5. Configuration](#5-configuration)
+  * [5. Output Settings](#5-output-settings)
   * [6. Additional Settings](#6-additional-settings)
   * [7. Selecting files](#7-selecting-files)
   * [8. Processing files](#8-processing-files)
@@ -22,7 +22,7 @@ Once the software is open for the first time, it is advised to run a test file t
 ## 2. Home Screen
 The home screen can be broken down into 3 sections:  
 **1. Files:** section for loading files and setting the output folder  
-**2. Configuration:** section to toggle between file types and edit the settings for the results  
+**2. Output Settings:** section to toggle between file types and edit the settings for the results  
 **3. Processing:** section to display the loaded files, select files, submit the processing and display the status of processing files  
 
 ![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/1.0_WaveHomeScreen.png)
@@ -58,11 +58,11 @@ If you cannot browse for the data files, you can type the following in:
  
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.1_Output_Folder.png)  
   
-- This will populate the bar at the top of the screen with the output folder. In order to save the folder as the output location click "Submit".
+- This will populate the 'Output Folder' box at the top of the screen with the selected folder. In order to save the folder as the output location click 'Submit' and 'OK' in the pop up window.
        
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.2_Output_Folder_Head.png)   
 
-- A popup box will open to confirm the location. Ensure this is where you want to just double check the output location is correct.
+- A pop up box will open to confirm the location. Ensure this is where you want to just double check the output location is correct.
 
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.3_Output_Folder_Confirm.png)    
 
@@ -72,8 +72,8 @@ If you cannot browse for the data files, you can type the following in:
 
 ***   
    
-##  5. Configuration
-There are three areas to the configuration part of Wave. They are: Monitor type, Output Resolution and Output Variables. Each can be edited as outlined below.   
+##  5. Output Settings
+There are three areas to the output settings in Wave; Monitor type, Output Resolution and Output Variables. Each can be edited as outlined below.   
 
 - **Monitor Type**
    * The initial configuration is for Axivity, but this can toggled easily between to set the file type for processing.
@@ -83,7 +83,7 @@ There are three areas to the configuration part of Wave. They are: Monitor type,
     * Resolutions can also be removed by double clicking on the specific resolution until you can type to remove the number of minutes.
   
 - **Output Variables**
-    * These can be toggled with a checkbox if you wish to edit which variables are that are included in the output.    
+    * These can be toggled with a checkbox if you wish to edit which variables are included in the output.    
     * Use the scroll bar to view all options.
   
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/6.0a_Settings_Statistics.png)   
@@ -95,12 +95,12 @@ There are three areas to the configuration part of Wave. They are: Monitor type,
   
 ![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/6.0_Additional_Settings_Homepage.png)   
 
-- **Adding a new Template**
+- **Adding a new Template**   
 To create a new template, click in the 'Template Options' box and type the new template name. Click 'Add'.   
      
 ![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/6.1_Additional_Settings_NewTemplate.png)   
 
-The new template name will appear in the drop down menu and the settings will no longer be greyed out/ can now be edited.   
+The new template name will appear in the 'Templates' drop down menu and the settings will no longer be greyed out so can now be edited.   
    
 ![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/6.2_Additional_Settings_NewTemplateEdit.png)   
    
@@ -115,7 +115,7 @@ The new template name will appear in the drop down menu and the settings will no
     * Plotting epochs can also be removed by double clicking on the specific epoch until you can type to remove the number of minutes.  
   
 - **Thresholds**  
-    * The thresholds are designed to split the processing into groups based on the defined Lists. It will give a variable representing the proportion of time spend above the Start point, then produce a variable for each increment until it reaches the Stop Point. 
+    * The thresholds are designed to generate intensity variables, based on the defined lists. It will give a variable representing the proportion of time spent above the Start point, then produce a variable for each increment until it reaches the Stop Point. 
         + For example, for the default first list, it will give the proportion of time spent above 1mg, 2mg, 3mg, 4mg and 5mg as it is working at increments of 1.
     * The threshold categories can be edited by clicking and typing in the 'Start Point', 'End Point' and 'Increment' boxes or alternatively, using the up and down arrows to alter the numbers.     
     
@@ -125,7 +125,7 @@ The new template name will appear in the drop down menu and the settings will no
      
 ![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/6.3_Additional_Settings_NewTemplateSave1.png) ![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/6.3_Additional_Settings_NewTemplateSave2.png)  
    
-- **Use template additional settings:**   
+- **Use template (additional settings):**   
     * To use the selected template for processing files, click 'Submit' and 'OK' in the pop up window. Then close the additional settings window.      
 ![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/6.4_Additional_Settings_NewTemplateSubmit1.png) ![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/6.4_Additional_Settings_NewTemplateSubmit2.png)   
    
@@ -141,7 +141,7 @@ Files to be processed can be selected by two methods;
      
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/4.0_Selecting_Files.png)   
   
-- Click the 'Select all' button to select all of the files that have been loaded
+- 7.2 clicking the 'Select all' button to select all of the files that have been loaded
     
 ![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/4.1_Selecting_Files_update.png)   
   
@@ -168,13 +168,15 @@ Files to be processed can be selected by two methods;
 
   
 - The status bar at the bottom of the status window summaries the current state of Wave. 
-    * E.g. the number of files currently being processed by the software (*'Processing: 1 of 1'*) or the status is ready to process (*'Not Processing'*)
+    * E.g. 
+    > * the number of files currently being processed by the software: *'Processing: 1 of 1'*
+    > * status as ready to process: *'Not Processing'*
 
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.2.1_Processing_Files.png) 
     
    
 **Cancelling a process**     
-- It is possible to cancel the processing of files. In the 'Status' tab, click 'Stop' at the bottom of the Status page to cancel the files that are currently being processed and queued for processing.    
+- It is possible to cancel the processing of files. In the 'Status' tab, click 'Stop' at the bottom of the Status page to cancel the files that are currently being processed and those queued for processing.    
 
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/8.4.1_Stop_Process.png)   
 

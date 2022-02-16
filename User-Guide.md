@@ -99,16 +99,12 @@ There are three areas to the configuration part of Wave. They are: Monitor type,
     * To create a new template, click in the 'Template Options' box and type the new template name. Click 'Add'.   
      
 ![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/6.1_Additional_Settings_NewTemplate.png)   
-    * The new template name will appear in the drop down menu and the settings will no longer be greyed out/ can now be edited.   
+    
+The new template name will appear in the drop down menu and the settings will no longer be greyed out/ can now be edited.   
    
 ![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/6.2_Additional_Settings_NewTemplateEdit.png)   
    
-![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/6.3_Additional_Settings_NewTemplateSave1.png) ![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/6.3_Additional_Settings_NewTemplateSave2.png)    
-   
-![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/6.4_Additional_Settings_NewTemplateSubmit1.png) ![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/6.4_Additional_Settings_NewTemplateSubmit2.png)   
-   
-
-   
+     
 - **Statistics**  
    * **Processing Epoch (seconds):** The epoch at which the raw data is processed can be edited by clicking and typing in the 'Processing Epoch' box.
    * **Noise Cutoff (milli-g):** The threshold set for still bout detection can be edited by clicking and typing in the 'Noise Cutoff' box.  
@@ -123,13 +119,18 @@ There are three areas to the configuration part of Wave. They are: Monitor type,
         + For example, for the default first list, it will give the proportion of time spent above 1mg, 2mg, 3mg, 4mg and 5mg as it is working at increments of 1.
     * The threshold categories can be edited by clicking and typing in the 'Start Point', 'End Point' and 'Increment' boxes or alternatively, using the up and down arrows to alter the numbers.     
     
-**Save changes and default to original settings**  - (NEED TO CHECK THIS SECTION IS CORRECT BUT NOT HAD THE VERSION WITH SETTINGS ENABLED)
 
 - **Save changes:** 
-    * Save any changes made by clicking 'Save', 'Submit' and then 'OK' in the pop up window.     
+    * Save any changes made to the template by clicking 'Save' and then 'OK' in the pop up window.     
      
+![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/6.3_Additional_Settings_NewTemplateSave1.png) ![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/6.3_Additional_Settings_NewTemplateSave2.png)  
+   
+- **Use the new template settings:**   
+    * To use the selected template for processing files, click 'Submit' and then 'OK' in the pop up window. Then close the additional settings window.      
+![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/6.4_Additional_Settings_NewTemplateSubmit1.png) ![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/6.4_Additional_Settings_NewTemplateSubmit2.png)   
+   
 - **Default settings:** 
-    * To change the settings back to the default, use the drop down option in the 'Configuration' box to select 'Default'. Click 'Save', 'Submit' and then 'OK' in the pop up window.    
+    * To change the settings back to the default, use the drop down option in the 'Templates' box to select 'Default'. Click 'Save' and then 'OK' in the pop up window and then click 'Submit' to use the default for processing files.    
    
 ***
    

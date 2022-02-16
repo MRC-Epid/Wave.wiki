@@ -12,7 +12,7 @@
 ---
 
 ## 1. Opening the Software    
-To open the software, double click the Wave.exe file if downloaded from [here](https://github.com/Cobine/Wave/releases). It may take a couple of minutes before it opens.   
+To open the software, double click the Wave.exe file if downloaded from [here](https://github.com/MRC-Epid/Wave/releases). It may take a couple of minutes before it opens.   
 Alternatively, to install and run Wave using Pycharm, click [here](https://github.com/Cobine/Wave/wiki/Installing-and-Running-Wave-using-PyCharm) for instructions. 
   
 Once the software is open for the first time, it is advised to run a test file to check the software is working on your machine. Please see information on the [Example files](https://github.com/Cobine/Wave/wiki/Examples) page to download the test files.   

@@ -99,7 +99,8 @@ There are three areas to the configuration part of Wave. They are: Monitor type,
     * To create a new template, click in the 'Template Options' box and type the new template name. Click 'Add'.   
      
 ![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/6.1_Additional_Settings_NewTemplate.png)   
-    * The 
+    * The new template name will appear in the drop down menu and the settings will no longer be greyed out/ can now be edited.   
+   
 ![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/6.2_Additional_Settings_NewTemplateEdit.png)   
    
 ![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/6.3_Additional_Settings_NewTemplateSave1.png) ![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/6.3_Additional_Settings_NewTemplateSave2.png)    

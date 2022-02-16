@@ -25,7 +25,7 @@ The home screen can be broken down into 3 sections:
 **2. Configuration:** section to toggle between file types and edit the settings for the results  
 **3. Processing:** section to display the loaded files, select files, submit the processing and display the status of processing files  
 
-![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/1.0a_WaveHomeScreen.png)
+![](Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/1.0_WaveHomeScreen.png)
 
 ***
   

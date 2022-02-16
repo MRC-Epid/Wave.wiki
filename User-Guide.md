@@ -25,7 +25,7 @@ The home screen can be broken down into 3 sections:
 **2. Configuration:** section to toggle between file types and edit the settings for the results  
 **3. Processing:** section to display the loaded files, select files, submit the processing and display the status of processing files  
 
-![](Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/1.0_WaveHomeScreen.png)
+![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/1.0_WaveHomeScreen.png)
 
 ***
   
@@ -68,7 +68,7 @@ If you cannot browse for the data files, you can type the following in:
 
 - The output folder will then appear at the bottom of the software, beneath the processing box
 
-![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.4_Output_Folder_Bottom.png)   
+![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/3.4_Output_Folder_Bottom.png)   
 
 ***   
    
@@ -93,11 +93,20 @@ There are three areas to the configuration part of Wave. They are: Monitor type,
 ## 6. Additional Settings    
 - To edit additional settings, click 'View' at the top of the page and 'Settings'.  The following settings window will open:  
   
-![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/7.0b_Additional_Settings_Homepage.png)   
+![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/6.0_Additional_Settings_Homepage.png)   
 
 - **Naming the settings**
-    * To give the new settings a name, click in the configuration box and Type the new settings name
- 
+    * To give the new settings a name, click in the configuration box and Type the new settings name   
+![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/6.1_Additional_Settings_NewTemplate.png)   
+    
+![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/6.2_Additional_Settings_NewTemplateEdit.png)   
+   
+![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/6.3_Additional_Settings_NewTemplateSave1.png) ![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/6.3_Additional_Settings_NewTemplateSave2.png)    
+   
+![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/6.4_Additional_Settings_NewTemplateSubmit1.png) ![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/6.4_Additional_Settings_NewTemplateSubmit2.png)   
+   
+
+   
 - **Statistics**  
    * **Processing Epoch (seconds):** The epoch at which the raw data is processed can be edited by clicking and typing in the 'Processing Epoch' box.
    * **Noise Cutoff (milli-g):** The threshold set for still bout detection can be edited by clicking and typing in the 'Noise Cutoff' box.  
@@ -131,18 +140,18 @@ Files to be processed can be selected by two methods;
   
 - Click the 'Select all' button to select all of the files that have been loaded
     
-![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/4.1_Selecting_Files.png)   
+![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/4.1_Selecting_Files_update.png)   
   
 - Use the 'Clear selection' button to remove all the selected files
      
-![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/4.2_Selecting_Files.png)   
+![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/4.2_Selecting_Files_update.png)   
    
 ***
    
 ## 8. Processing files    
 - When the files to process have been selected, and results folder confirmed, select 'Submit' at the bottom of the page to start the processing and 'OK' in the pop up window.     
   
-![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.0_Processing_Files.png) ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.2.3_Processing_Files.png)
+![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/8.0_Processing_Files.png) ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.2.3_Processing_Files.png)
   
 - Click on the 'Status' tab to check the progress of the processing. The file(s) will display as *'Pending'*, *'Running'*, *'Complete'* or *'Error'* in the progress column.**     
     * **Pending:** the file is queued for processing  

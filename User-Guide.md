@@ -91,14 +91,15 @@ There are three areas to the configuration part of Wave. They are: Monitor type,
 ***
   
 ## 6. Additional Settings    
-- To edit additional settings, click 'View' at the top of the page and 'Settings'.  The following settings window will open:  
+- To create a new template in order to edit additional settings, click 'View' at the top of the page and 'Settings'.  The following settings window will open:  
   
 ![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/6.0_Additional_Settings_Homepage.png)   
 
-- **Naming the settings**
-    * To give the new settings a name, click in the configuration box and Type the new settings name   
+- **Adding a new Template**
+    * To create a new template, click in the 'Template Options' box and type the new template name. Click 'Add'.   
+     
 ![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/6.1_Additional_Settings_NewTemplate.png)   
-    
+    * The 
 ![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/6.2_Additional_Settings_NewTemplateEdit.png)   
    
 ![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/6.3_Additional_Settings_NewTemplateSave1.png) ![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/6.3_Additional_Settings_NewTemplateSave2.png)    

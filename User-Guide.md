@@ -96,10 +96,10 @@ There are three areas to the configuration part of Wave. They are: Monitor type,
 ![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/6.0_Additional_Settings_Homepage.png)   
 
 - **Adding a new Template**
-    * To create a new template, click in the 'Template Options' box and type the new template name. Click 'Add'.   
+To create a new template, click in the 'Template Options' box and type the new template name. Click 'Add'.   
      
 ![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/6.1_Additional_Settings_NewTemplate.png)   
-    
+
 The new template name will appear in the drop down menu and the settings will no longer be greyed out/ can now be edited.   
    
 ![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/6.2_Additional_Settings_NewTemplateEdit.png)   
@@ -121,16 +121,16 @@ The new template name will appear in the drop down menu and the settings will no
     
 
 - **Save changes:** 
-    * Save any changes made to the template by clicking 'Save' and then 'OK' in the pop up window.     
+    * Save any changes made to the template by clicking 'Save' and 'OK' in the pop up window.     
      
 ![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/6.3_Additional_Settings_NewTemplateSave1.png) ![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/6.3_Additional_Settings_NewTemplateSave2.png)  
    
-- **Use the new template settings:**   
-    * To use the selected template for processing files, click 'Submit' and then 'OK' in the pop up window. Then close the additional settings window.      
+- **Use template additional settings:**   
+    * To use the selected template for processing files, click 'Submit' and 'OK' in the pop up window. Then close the additional settings window.      
 ![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/6.4_Additional_Settings_NewTemplateSubmit1.png) ![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/6.4_Additional_Settings_NewTemplateSubmit2.png)   
    
 - **Default settings:** 
-    * To change the settings back to the default, use the drop down option in the 'Templates' box to select 'Default'. Click 'Save' and then 'OK' in the pop up window and then click 'Submit' to use the default for processing files.    
+    * To change the settings back to the default, use the drop down option in the 'Templates' box to select 'Default'. Click 'Submit' and then 'OK' in the pop up window to use the default for processing files.    
    
 ***
    
@@ -152,7 +152,7 @@ Files to be processed can be selected by two methods;
 ***
    
 ## 8. Processing files    
-- When the files to process have been selected, and results folder confirmed, select 'Submit' at the bottom of the page to start the processing and 'OK' in the pop up window.     
+- When the files to process have been selected, and results folder confirmed, select 'Run' at the bottom of the page to start the processing and 'OK' in the pop up window.     
   
 ![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/8.0_Processing_Files.png) ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.2.3_Processing_Files.png)
   
@@ -162,19 +162,19 @@ Files to be processed can be selected by two methods;
     * **Complete:** the file has finished processing and any outputs will be in the folder displayed under the 'Output' column.  
     * **Error:** the file has ran into an error whilst processing. The software will move onto the next file.   
    
-- The folderpath of the data file and output results folder will be displayed. The folderpath can be copied and pasted should you wish to use this method to navigate to the output folder for example.  
+- The folderpath of the data file and output results folder will be displayed. The folderpath can be copied and pasted should you wish to use this method to navigate to the output folder, for example.  
    
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.1a_Processing_Files.png)   
 
   
 - The status bar at the bottom of the status window summaries the current state of Wave. 
-    * E.g. the number of files currently being processed by the software.
+    * E.g. the number of files currently being processed by the software (*'Processing: 1 of 1'*) or the status is ready to process (*'Not Processing'*)
 
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.2.1_Processing_Files.png) 
     
    
-Cancelling a process     
-- It is possible to cancel the processing of files. In the 'Status' tab, click 'Stop' at the bottom of the Status page.    
+**Cancelling a process**     
+- It is possible to cancel the processing of files. In the 'Status' tab, click 'Stop' at the bottom of the Status page to cancel the files that are currently being processed and queued for processing.    
 
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/8.4.1_Stop_Process.png)   
 

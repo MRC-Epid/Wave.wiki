@@ -5,7 +5,7 @@
 - [What size files can I process?](#what-size-files-can-i-process)    
 - [Can I process multiple files from a project using Wave?](#can-i-process-multiple-files-from-a-project-using-wave)
 - [Why is there a requirement for screen resolution?](#why-is-there-a-requirement-for-screen-resolution)
-= [Why does my file say 'Error' when processing?]()
+= [Why does my file say 'Error' when processing?](#why-does-my-file-say-error-when-processing)
 
 
 ## What data formats does Wave accept?

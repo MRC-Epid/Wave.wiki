@@ -21,3 +21,5 @@ The most fundamental system requirement is RAM, as Wave saves on CPU performance
 ## Can I process multiple files from a project using Wave?
 
 Yes, Wave has the ability to load multiple files into the software for processing. The processing will be automatically carried out sequentially if multiple files are selected. Please see the [User Guide](https://github.com/MRC-Epid/Wave/wiki/User-Guide) for further information on loading multiple files.
+
+## Why is there a requirement for screen resolution?

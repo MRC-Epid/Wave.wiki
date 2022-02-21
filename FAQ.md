@@ -4,6 +4,7 @@
 - [Do I need a high-specification PC to process files?](#do-i-need-a-high-specification-pc-to-process-files)  
 - [What size files can I process?](#what-size-files-can-i-process)    
 - [Can I process multiple files from a project using Wave?](#can-i-process-multiple-files-from-a-project-using-wave)
+- [Why is there a requirement for screen resolution?](#why-is-there-a-requirement-for-screen-resolution)
 
 
 ## What data formats does Wave accept?

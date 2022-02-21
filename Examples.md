@@ -1,6 +1,6 @@
 ## Example files for Wave
 
-Example files can be downloaded from the examples [folder](https://github.com/Cobine/Wave/tree/main/Example_Files) and processed using Wave once the software has been installed. Please see the [Setup guide](https://github.com/Cobine/Wave/wiki/Setup) for instructions on how to install Wave. Instructions on how to process files can be found [here](https://github.com/Cobine/Wave/wiki/User-Guide).
+Example files can be downloaded from the examples [folder](https://github.com/MRC-Epid/Wave/tree/main/Example_Files) and processed using Wave once the software has been installed. Please see the [Setup guide](https://github.com/MRC-Epid/Wave/wiki/Setup) for instructions on how to install Wave. Instructions on how to process files can be found [here](https://github.com/MRC-Epid/Wave/wiki/User-Guide).
 
   * [Axivity Test File 1](#Axivity-Test-File-1)
   * [Axivity Test File 2](#Axivity-Test-File-2)

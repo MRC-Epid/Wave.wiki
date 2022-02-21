@@ -9,7 +9,7 @@
   * [User Guide](https://github.com/MRC-Epid/Wave/wiki/User-Guide/)
   * [Example Files](Examples)
 - [Help & Community](#help---community)
-  * [Gitter](#gitter)
+  * [Discussions](#discussions)
   * [FAQ](#faq)
 
 ## Introduction 

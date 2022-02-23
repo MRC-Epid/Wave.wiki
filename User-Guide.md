@@ -12,8 +12,8 @@
 ---
 
 ## 1. Opening the Software    
-To open the software, double click the Wave.exe file if downloaded from [here](https://github.com/MRC-Epid/Wave/releases). It may take a couple of minutes before it opens.   
-Alternatively, to install and run Wave using Pycharm, click [here](https://github.com/Cobine/Wave/wiki/Installing-and-Running-Wave-using-PyCharm) for instructions. 
+Once downloaded from [here](https://github.com/MRC-Epid/Wave/releases), move the Wave.exe file to the location you will run it from on your machine (not the downloads folder). To open the software, double click the Wave.exe file from this location. It may take a couple of minutes before it opens.   
+Alternatively, to install and run Wave using Pycharm, click [here](https://github.com/Cobine/Wave/wiki/Installing-and-Running-Wave-using-PyCharm) for instructions.  
   
 Once the software is open for the first time, it is advised to run a test file to check the software is working on your machine. Please see information on the [Example files](https://github.com/Cobine/Wave/wiki/Examples) page to download the test files.   
 
@@ -30,9 +30,9 @@ The home screen can be broken down into 3 sections:
 ***
   
 ## 3. Loading Files   
-Files can be loaded by two methods; 1) browsing that allows for single and multiple file selection (preferred method) and 2) entering the path and filename allowing single file selection.     
+Files can be loaded by browsing that allows for single and multiple file selection.
   
-**Method 1: Browse (single and multiple file selection)**     
+**Browse (single and multiple file selection)**     
 
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/2.0_Loadfiles.png)   
 - Use the 'Browse' button to open a dialog box and select either one or multiple files so they appear in the 'File name:' box.  
@@ -42,8 +42,8 @@ Files can be loaded by two methods; 1) browsing that allows for single and multi
 
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/2.2_Loadfiles.png)   
   
-**Method 2: Entering path and filename (single file selection)**  
-If you cannot browse for the data files, you can type the following in:   
+   
+If you cannot browse for the data files, you can use single file selection and type the following in:   
 - Enter the full path, including filename and extension (e.g. .cwa or .bin), into the Data Files: dialog box and click submit.  
 - This will populate the file under the Processing > Data tab. Only one file at a time may be accepted using this method.  
    
@@ -76,14 +76,14 @@ If you cannot browse for the data files, you can type the following in:
 There are three areas to the output settings in Wave; Monitor type, Output Resolution and Output Variables. Each can be edited as outlined below.   
 
 - **Monitor Type**
-   * The initial configuration is for Axivity, but this can toggled easily between to set the file type for processing.
+   * The initial configuration is for Axivity, but this can switched easily between file types to select GeneActiv for processing.
   
 - **Output Resolution (in minutes)**  
     * More resolutions are supported and can be added by double clicking in the resolution box and typing the desired resolution for the output (in minutes).
     * Resolutions can also be removed by double clicking on the specific resolution until you can type to remove the number of minutes.
   
 - **Output Variables**
-    * These can be toggled with a checkbox if you wish to edit which variables are included in the output.    
+    * These can be selected and deselected with a checkbox if you wish to edit which variables are included in the output.    
     * Use the scroll bar to view all options.
   
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/6.0a_Settings_Statistics.png)   
@@ -115,9 +115,9 @@ The new template name will appear in the 'Templates' drop down menu and the sett
     * Plotting epochs can also be removed by double clicking on the specific epoch until you can type to remove the number of minutes.  
   
 - **Thresholds**  
-    * The thresholds are designed to generate intensity variables, based on the defined lists. It will give a variable representing the proportion of time spent above the Start point, then produce a variable for each increment until it reaches the Stop Point. 
+    * The thresholds are designed to generate intensity variables, based on the defined lists. It will give a variable representing the proportion of time spent above the First Section Point, then produce a variable for each increment until it reaches the Last Section Point. 
         + For example, for the default first list, it will give the proportion of time spent above 1mg, 2mg, 3mg, 4mg and 5mg as it is working at increments of 1.
-    * The threshold categories can be edited by clicking and typing in the 'Start Point', 'End Point' and 'Increment' boxes or alternatively, using the up and down arrows to alter the numbers.     
+    * The threshold categories can be edited by clicking and typing in the 'First Section Point', 'Last Section Point' and 'Increment' boxes or alternatively, using the up and down arrows to alter the numbers.     
     
 
 - **Save changes:** 
@@ -145,7 +145,7 @@ Files to be processed can be selected by two methods;
     
 ![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/4.1_Selecting_Files_update.png)   
   
-- Use the 'Clear selection' button to remove all the selected files
+- Use the 'Clear selection' button to deselect all the selected files
      
 ![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/4.2_Selecting_Files_update.png)   
    
@@ -162,7 +162,7 @@ Files to be processed can be selected by two methods;
     * **Complete:** the file has finished processing and any outputs will be in the folder displayed under the 'Output' column.  
     * **Error:** the file has ran into an error whilst processing. The software will move onto the next file.   
    
-- The folderpath of the data file and output results folder will be displayed. The folderpath can be copied and pasted should you wish to use this method to navigate to the output folder, for example.  
+- The folderpath of the data file and output folder will be displayed. The folderpath can be copied and pasted should you wish to use this method to navigate to the output folder, for example.  
    
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.1a_Processing_Files.png)   
 
@@ -204,12 +204,11 @@ Files to be processed can be selected by two methods;
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/8.1_Data_Dictionary_Filter.png)
   
 - Use the ‘Filter syntax’ drop down box to sort by:   
-    * **Regular expression:** Regular expressions, also known as regexes or regex patterns, are essentially a tiny, highly specialized programming language. Using this language, you specify the rules for the set of possible strings that you want to match. You can extract information from any string data by searching through text to find what you need.  
-        + Example: 
-    * **Wildcard:** Use wildcard to locate a specific item when you can't remember exactly how it is spelled. Wildcards are special characters that can stand in for unknown characters.    
-        + Example: if the filter contains temp. and you specify to make the search case insensitive, the regular expression contains the wildcard (.) and repeat (*) special characters, indicating you want to find strings that start with temp followed by any string of characters. Messages containing either 'temperature' or 'temporary' are matched.
     * **Fixed string:** Most filtering can be done with a fixed string, which uses the letters and characters to simply match themselves in the data dictionary.    
-        + Example: the fixed string 'test' will match the string 'test' exactly. You can enable a case-insensitive mode that would let this fixed string match Test or TEST as well. But this would not return testing.
+        + Example: the fixed string 'temp' will match any text containing 'temp'. You can enable a case-insensitive mode that returns text containing Temp or TEMP as well. 
+   
+Other search filters are available from the drop down menu however the fixed string function will capture the most results.   
+
          
 - Use the ‘Filter column’ drop down box to change between sorting by either ‘Variable’, ‘Example’ or ‘Description’.  
    

@@ -152,7 +152,7 @@ Files to be processed can be selected by two methods;
 ***
    
 ## 8. Processing files    
-- When the files to process have been selected, and results folder confirmed, select 'Run' at the bottom of the page to start the processing and 'OK' in the pop up window.     
+- When the files to process have been selected, and output folder confirmed, select 'Run' at the bottom of the page to start the processing and 'OK' in the pop up window.     
   
 ![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/8.0_Processing_Files.png) ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.2.3_Processing_Files.png)
   

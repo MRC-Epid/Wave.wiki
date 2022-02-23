@@ -22,7 +22,7 @@ Once the software is open for the first time, it is advised to run a test file t
 ## 2. Home Screen
 The home screen can be broken down into 3 sections:  
 **1. Files:** section for loading files and setting the output folder  
-**2. Output Settings:** section to toggle between file types and edit the settings for the results  
+**2. Output Settings:** section to switch between file types and edit the settings for the results  
 **3. Processing:** section to display the loaded files, select files, submit the processing and display the status of processing files  
 
 ![](https://github.com/MRC-Epid/Wave/blob/main/Images/Basic_User_Screenshots/UserGuide_NewImages_V1.1.0/1.0_WaveHomeScreen.png)
@@ -110,7 +110,7 @@ The new template name will appear in the 'Templates' drop down menu and the sett
    * **Noise Cutoff (milli-g):** The threshold set for still bout detection can be edited by clicking and typing in the 'Noise Cutoff' box.  
   
 - **Plotting**   
-    * Plotting can be switched on and off by toggling between 'Enabled' (to output plots) and 'Disabled' (to stop outputting plots).  
+    * Plotting can be switched on and off by switching between 'Enabled' (to output plots) and 'Disabled' (to stop outputting plots).  
     * Additional epochs at which the plots are outputted can be added by double clicking in the 'Epoch' box and typing the desired epoch (in minutes).  
     * Plotting epochs can also be removed by double clicking on the specific epoch until you can type to remove the number of minutes.  
   
@@ -214,6 +214,6 @@ Other search filters are available from the drop down menu however the fixed str
    
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/8.2_Data_Dictionary_Filter.png)    
     
-- Case sensitive filter and case sensitive sorting can be toggled on and off by checking and unchecking the boxes. 
+- Case sensitive filter and case sensitive sorting can be switched on and off by checking and unchecking the boxes. 
   
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/8.3_Data_Dictionary_CaseSensitive.png)

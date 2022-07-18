@@ -113,7 +113,8 @@ The new template name will appear in the 'Templates' drop down menu and the sett
     * Plotting can be switched on and off by switching between 'Enabled' (to output plots) and 'Disabled' (to stop outputting plots).  
     * Additional epochs at which the plots are outputted can be added by double clicking in the 'Epoch' box and typing the desired epoch (in minutes).  
     * Plotting epochs can also be removed by double clicking on the specific epoch until you can type to remove the number of minutes.  
-  
+    * NOTE: when adding plotting epochs, the plot resolution needs to match those in the output resolution in order to generate plots.   
+   
 - **Thresholds**  
     * The thresholds are designed to generate intensity variables, based on the defined lists. It will give a variable representing the proportion of time spent above the First Section Point, then produce a variable for each increment until it reaches the Last Section Point. 
         + For example, for the default first list, it will give the proportion of time spent above 1mg, 2mg, 3mg, 4mg and 5mg as it is working at increments of 1.

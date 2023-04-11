@@ -20,4 +20,3 @@ Please [Click Here](Installing-and-Running-Wave-using-PyCharm) to follow the ins
 
 Should you feel confident in command line input, Wave can be installed using the commands for any of the below Operating Systems:
 - [Windows](Windows)
-- [Linux](Linux)

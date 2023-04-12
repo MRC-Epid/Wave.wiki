@@ -17,5 +17,4 @@ An Axivity .cwa file with 1 hour of wear time. This a second, slightly larger te
 ### Axivity Test File 3
 An Axivity .cwa file with 2 hours of wear time. This a third, larger test file for checking the software is working on your machine.
 - [Download EXAMPLE_AX3_03.cwa](https://github.com/Cobine/Wave/blob/main/Example_Files/EXAMPLE_AX3_03.cwa?raw=true)   
-  
-### Click here for WAMAA Example Files     
+    
